@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0a0a1a;
+  color: white;
+  font-family: monospace;
+  font-size: 20px;
+  padding: 20px;
+}
+
+#scene-container {
+  position: relative;
+  width: 600px;
+  height: 400px;
+  overflow: hidden;
+}
+
+#scene-img {
+  width: 600px;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+#character-img {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 350px;
+}
+#character-img[data-character="teacher2"] {
+  width: 250px;
+}
+#character-img[data-character="teacher3"] {
+  width: 200px;
+}
+
+#narrative {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: white;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px;
+  width: 90%;
+}
+
+#dialogue {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  color: white;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px;
+  width: 90%;
+}
+
+button {
+  display: block;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+button:hover {
+  background: white;
+  color: black;
+}
